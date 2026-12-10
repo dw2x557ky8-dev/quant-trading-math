@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/51bodila/quant-trading-math">
+<a href="https://github.com/dw2x557ky8-dev/quant-trading-math">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <img alt="Quant Trading Math: the math behind trading bots. 10 levels, 50 formulas, tested Python for any trading system" src="assets/banner-light.png" width="100%">
@@ -9,8 +9,8 @@
 
 <br/>
 
-[![Tests](https://github.com/51bodila/quant-trading-math/actions/workflows/tests.yml/badge.svg)](https://github.com/51bodila/quant-trading-math/actions/workflows/tests.yml)
-[![Stars](https://img.shields.io/github/stars/51bodila/quant-trading-math?style=flat-square&logo=github&color=2563eb)](https://github.com/51bodila/quant-trading-math/stargazers)
+[![Tests](https://github.com/dw2x557ky8-dev/quant-trading-math/actions/workflows/tests.yml/badge.svg)](https://github.com/dw2x557ky8-dev/quant-trading-math/actions/workflows/tests.yml)
+[![Stars](https://img.shields.io/github/stars/dw2x557ky8-dev/quant-trading-math?style=flat-square&logo=github&color=2563eb)](https://github.com/dw2x557ky8-dev/quant-trading-math/stargazers)
 ![Formulas](https://img.shields.io/badge/formulas-50-2563eb?style=flat-square)
 ![Functions](https://img.shields.io/badge/python_functions-148-2563eb?style=flat-square&logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-205_passing-1a7f37?style=flat-square)
@@ -38,7 +38,7 @@ Every number on the sheet is reproduced by a unit test. **205 tests, 148 functio
 ## 🚀 Install
 
 ```bash
-pip install git+https://github.com/51bodila/quant-trading-math
+pip install git+https://github.com/dw2x557ky8-dev/quant-trading-math
 ```
 
 ```python
@@ -96,7 +96,7 @@ Every level is also a submodule: `qm.probability`, `qm.statistics`, `qm.linear_a
 **Agent mode.** Give your coding agent the skill in [`skills/quant-trading-math/SKILL.md`](skills/quant-trading-math/SKILL.md). It tells the agent to stop doing the arithmetic in its head and call the tested `qtmath` function instead, and which level answers which question. Or send this one message:
 
 ```text
-Clone https://github.com/51bodila/quant-trading-math, pip install it, read skills/quant-trading-math/SKILL.md, and use qtmath for every number in my trading system from now on.
+Clone https://github.com/dw2x557ky8-dev/quant-trading-math, pip install it, read skills/quant-trading-math/SKILL.md, and use qtmath for every number in my trading system from now on.
 ```
 
 **Data.** All 50 formulas as [`data/formulas.csv`](data/formulas.csv) and [`data/formulas.json`](data/formulas.json): level, formula, means, where it pays, interview question.
@@ -104,7 +104,7 @@ Clone https://github.com/51bodila/quant-trading-math, pip install it, read skill
 ## 🧪 Run the tests
 
 ```bash
-git clone https://github.com/51bodila/quant-trading-math && cd quant-trading-math
+git clone https://github.com/dw2x557ky8-dev/quant-trading-math && cd quant-trading-math
 pip install -e ".[dev]"
 pytest -q        # 205 passed
 ```
@@ -123,4 +123,4 @@ If this helped you, **star the repo** so others can find it, and **[follow @51bo
 
 MIT. See [LICENSE](LICENSE). Educational material, **not financial advice**. Trading involves risk of loss. Test on paper first.
 
-<div align="center"><sub>Made by <a href="https://x.com/51bodila">@51bodila</a></sub></div>
+<div align="center"><sub>Made by <a href="https://x.com/51bodila">@51bodila</a> · forked from <a href="https://github.com/51bodila/quant-trading-math">51bodila/quant-trading-math</a></sub></div>
